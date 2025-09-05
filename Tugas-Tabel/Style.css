@@ -1,0 +1,25 @@
+table {
+    text-align: left;
+    width: 60%;
+    margin: 40px auto 0 auto;
+}
+
+th, td {
+    border: 3px solid black;
+    padding: 10px;
+    margin: 0 auto;
+   
+}
+
+th {
+    background-color: #e36e6e;
+    color: white;
+    
+}
+
+.footer {
+    background-color: #e36e6e;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
